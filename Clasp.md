@@ -1,0 +1,1 @@
+Equivalent to Git commands to work with Google Apps Script.

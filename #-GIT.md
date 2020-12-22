@@ -3,9 +3,9 @@ GIT is a Version control software.
 <br>
 Install Git
 <br>
-```
+`
     sudo apt-get install git-core
-```
+`
 <br>
 
 <br>

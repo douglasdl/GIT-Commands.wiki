@@ -8,6 +8,9 @@ Create the git user
 Change the current user to 'git'.  
 `sudo su - git`
 
+Change the user password (if you want)  
+`sudo passwd username`
+
 Create the directory '.ssh' and set the permissions to '0700'.  
 `mkdir -p ~/.ssh && chmod 0700 ~/.ssh`
 

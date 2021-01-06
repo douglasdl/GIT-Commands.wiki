@@ -26,8 +26,11 @@ Create a new Repository on your server
 
 # Configure your Local Git Repository
 
-Show your public key (if you have)  
+Show your public key on Linux (if you have)  
 `cat ~/.ssh/id_rsa.pub`
+
+Show your public key on Windows (if you have)  
+`type C:\Users\USERNAME\.ssh\id_rsa.pub`
 
 Create a public key (if you don't have)  
 `ssh-keygen -t rsa -b 4096 -C "your_email@domain.com"`

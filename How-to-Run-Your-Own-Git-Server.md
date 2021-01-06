@@ -32,6 +32,9 @@ Show your public key on Linux (if you have)
 Show your public key on Windows (if you have)  
 `type C:\Users\USERNAME\.ssh\id_rsa.pub`
 
+Copy your public key to clipboard on Windows (if you have)  
+`type  C:\Users\USERNAME\.ssh\id_rsa.pub | clip`
+
 Create a public key (if you don't have)  
 `ssh-keygen -t rsa -b 4096 -C "your_email@domain.com"`
 

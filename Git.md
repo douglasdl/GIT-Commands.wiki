@@ -1,4 +1,4 @@
-[Git](https: git scm.com) is a Version Control System (VCS).
+[Git](https://git-scm.com/) is a Version Control System (VCS).
 
 ## Instalation
 Update the package index  

@@ -1,4 +1,4 @@
-GIT is a Version control software.
+[Git](https: git scm.com) is a Version Control System (VCS).
 
 ## Instalation
 Update the package index  

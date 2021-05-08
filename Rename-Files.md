@@ -9,7 +9,7 @@ If you rename a file from your repository, you need to do 2 steps.
 ```
 
 Or you can directly rename using git move command:
-## Rename / Move
+## Rename
 ```sh
     git mv <old_file> <new_file>
 ```

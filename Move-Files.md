@@ -9,7 +9,7 @@ If you move a file from your repository, you need to do 2 steps.
 ```
 
 Or you can directly move using git move command:
-## Rename / Move
+## Move
 ```sh
     git mv <old_folder> <new_folder>
 ```

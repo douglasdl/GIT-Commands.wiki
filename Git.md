@@ -2,30 +2,31 @@
 
 ## Instalation
 Update the package index  
-```
+```sh
     sudo apt update
 ```  
 Install Git  
-```
+```sh
     sudo apt install git
 ```  
-Check installed version  
-```
-    git --version
-```  
-  
+
 Install Git  
-```
+```sh
     sudo apt-get install git-core
 ```  
 
+Check installed version  
+```sh
+    git --version
+```  
+
 Add git user  
-```
+```sh
     sudo useradd git
 ```  
 
 Set/Change git user password    
-```
+```sh
     passwd git
 ```
 

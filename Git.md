@@ -32,22 +32,22 @@ Set/Change git user password
 
 ## Standard Graphical interface to Git  
 View History and Changes    
-```
+```sh
     gitk
 ```  
   
 Edit and Manage your projects  
-```
+```sh
     git-gui
 ```
 
 ## Setup and Config  
 Usar Saídas do GIT Coloridas
-```
+```sh
     git config color.ui true
 ```  
   
 Exibir Log em Apenas uma Linha por Commit  
-```
+```sh
     git config format.pretty oneline
-```  
+```
